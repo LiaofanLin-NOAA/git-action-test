@@ -1,0 +1,2752 @@
+{
+  "@context": [
+    "https://geojson.org/geojson-ld/geojson-context.jsonld",
+    {
+      "@version": "1.1",
+      "wx": "https://api.weather.gov/ontology#",
+      "@vocab": "https://api.weather.gov/ontology#"
+    }
+  ],
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eec0925314d9626500a2f8c466ddc6542674f6a1.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -123.13,
+              38.45
+            ],
+            [
+              -123.52,
+              38.77
+            ],
+            [
+              -123.08,
+              38.85
+            ],
+            [
+              -122.75,
+              38.8
+            ],
+            [
+              -122.31,
+              38.16
+            ],
+            [
+              -122.49,
+              38.11
+            ],
+            [
+              -122.5,
+              38.02
+            ],
+            [
+              -122.45,
+              37.99
+            ],
+            [
+              -122.53,
+              37.94
+            ],
+            [
+              -122.54,
+              37.95
+            ],
+            [
+              -122.54,
+              37.94
+            ],
+            [
+              -122.45,
+              37.87
+            ],
+            [
+              -122.48,
+              37.84
+            ],
+            [
+              -122.69,
+              37.93
+            ],
+            [
+              -122.73,
+              37.9
+            ],
+            [
+              -122.93,
+              38.09
+            ],
+            [
+              -123.02,
+              37.99
+            ],
+            [
+              -122.95,
+              38.15
+            ],
+            [
+              -122.98,
+              38.22
+            ],
+            [
+              -122.83,
+              38.09
+            ],
+            [
+              -123.13,
+              38.45
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eec0925314d9626500a2f8c466ddc6542674f6a1.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.eec0925314d9626500a2f8c466ddc6542674f6a1.001.1",
+        "areaDesc": "Marin, CA; Napa, CA; Sonoma, CA",
+        "geocode": {
+          "SAME": [
+            "006041",
+            "006055",
+            "006097"
+          ],
+          "UGC": [
+            "CAC041",
+            "CAC055",
+            "CAC097"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC041",
+          "https://api.weather.gov/zones/county/CAC055",
+          "https://api.weather.gov/zones/county/CAC097"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6d7c463b493de8aeb244812d0d6eacbea9c9f6c2.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.6d7c463b493de8aeb244812d0d6eacbea9c9f6c2.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T17:18:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T19:22:00-08:00",
+        "effective": "2026-12-29T19:22:00-08:00",
+        "onset": "2026-12-29T19:22:00-08:00",
+        "expires": "2026-12-30T07:45:00-08:00",
+        "ends": "2026-12-30T07:45:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Advisory issued December 29 at 7:22PM PST until December 30 at 7:45AM PST by NWS San Francisco CA",
+        "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall continues.\n\n* WHERE...Marin County in northern California...\nSouthwestern Napa County in northern California...\nSonoma County in northern California...\n\n* WHEN...Until 745 AM PST Wednesday.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nWater over roadways. Some low-water crossings may become\nimpassable.\n\n* ADDITIONAL DETAILS...\n- At 721 PM PST, Doppler radar indicated heavy rain. This  is\ncausing urban and small stream flooding.\n- A Flash Flood Warning is in effect through 10 PM along the\nHighway 101 corridor in Marin County.\n- Some locations that will experience flooding include...\nSanta Rosa, Petaluma, San Rafael, Novato, Rohnert Park, Windsor,\nMill Valley, San Anselmo, Larkspur, Healdsburg, Sonoma, Corte\nMadera, Tiburon, Cloverdale, Fairfax, Sebastopol, Cotati,\nSausalito and Roseland.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KMTR 300322"
+          ],
+          "NWSheadline": [
+            "FLOOD ADVISORY NOW IN EFFECT UNTIL 745 AM PST WEDNESDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.EXT.KMTR.FA.Y.0076.000000T0000Z-261230T1545Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T07:45:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e5fba9f9eed47eb101628b83d43adc76f89adc13.001.1,2026-12-29T15:46:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.213ca3b26ea4eba172e22b0f33d78b8e78a00a24.001.1,2026-12-29T15:17:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.2d257eba4ae1a7d324f66eedbc11c399c5811fd3.001.1,2026-12-29T12:43:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "FAY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2bbf86b0d247ff4d4ccdb0b64cb57d9a1810fc5.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.71,
+              38.73
+            ],
+            [
+              -122.65,
+              38.71
+            ],
+            [
+              -122.63,
+              38.67
+            ],
+            [
+              -122.46,
+              38.71
+            ],
+            [
+              -122.38,
+              38.8
+            ],
+            [
+              -122.39,
+              38.86
+            ],
+            [
+              -122.29,
+              38.84
+            ],
+            [
+              -122.22,
+              38.7
+            ],
+            [
+              -122.13,
+              38.59
+            ],
+            [
+              -122.1,
+              38.51
+            ],
+            [
+              -122.13,
+              38.43
+            ],
+            [
+              -122.06,
+              38.33
+            ],
+            [
+              -122.21,
+              38.32
+            ],
+            [
+              -122.19,
+              38.27
+            ],
+            [
+              -122.22,
+              38.27
+            ],
+            [
+              -122.19,
+              38.26
+            ],
+            [
+              -122.21,
+              38.25
+            ],
+            [
+              -122.22,
+              38.19
+            ],
+            [
+              -122.2,
+              38.16
+            ],
+            [
+              -122.31,
+              38.16
+            ],
+            [
+              -122.71,
+              38.73
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2bbf86b0d247ff4d4ccdb0b64cb57d9a1810fc5.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.c2bbf86b0d247ff4d4ccdb0b64cb57d9a1810fc5.001.1",
+        "areaDesc": "Napa, CA; Sonoma, CA",
+        "geocode": {
+          "SAME": [
+            "006055",
+            "006097"
+          ],
+          "UGC": [
+            "CAC055",
+            "CAC097"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC055",
+          "https://api.weather.gov/zones/county/CAC097"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2370e751fcdebd1a820b390854bafa6235c1f5cf.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.2370e751fcdebd1a820b390854bafa6235c1f5cf.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T17:09:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T19:20:00-08:00",
+        "effective": "2026-12-29T19:20:00-08:00",
+        "onset": "2026-12-29T19:20:00-08:00",
+        "expires": "2026-12-30T07:30:00-08:00",
+        "ends": "2026-12-30T07:30:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Advisory issued December 29 at 7:20PM PST until December 30 at 7:30AM PST by NWS San Francisco CA",
+        "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall continues.\n\n* WHERE...Napa County in northern California...\nNortheastern Sonoma County in northern California...\n\n* WHEN...Until 730 AM PST Wednesday.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nWater over roadways. Some low-water crossings may become\nimpassable.\n\n* ADDITIONAL DETAILS...\n- At 720 PM PST, Doppler radar indicated heavy rain. This  will\ncause urban and small stream flooding.\n- Highway 121 is the most likely place to experience minor\nflooding.\n- Some locations that will experience flooding include...\nNapa, American Canyon, St. Helena, Calistoga, Yountville, Angwin\nand Deer Park.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KMTR 300320"
+          ],
+          "NWSheadline": [
+            "FLOOD ADVISORY NOW IN EFFECT UNTIL 730 AM PST WEDNESDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.EXT.KMTR.FA.Y.0078.000000T0000Z-261230T1530Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T07:30:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.c2e42b88b9c20e46b75768f7c05f14658c30ef4c.001.1,2026-12-29T14:23:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "FAY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4c427331ed7db46d5f396008b3cdeb53a766d58.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.64,
+              38.18
+            ],
+            [
+              -122.57,
+              38.19
+            ],
+            [
+              -122.49,
+              38.11
+            ],
+            [
+              -122.5,
+              38.02
+            ],
+            [
+              -122.45,
+              37.99
+            ],
+            [
+              -122.51,
+              37.97
+            ],
+            [
+              -122.48,
+              37.94
+            ],
+            [
+              -122.53,
+              37.94
+            ],
+            [
+              -122.54,
+              37.95
+            ],
+            [
+              -122.54,
+              37.94
+            ],
+            [
+              -122.45,
+              37.87
+            ],
+            [
+              -122.49,
+              37.89
+            ],
+            [
+              -122.5,
+              37.89
+            ],
+            [
+              -122.5,
+              37.88
+            ],
+            [
+              -122.52,
+              37.89
+            ],
+            [
+              -122.48,
+              37.86
+            ],
+            [
+              -122.47,
+              37.83
+            ],
+            [
+              -122.53,
+              37.82
+            ],
+            [
+              -122.68,
+              37.93
+            ],
+            [
+              -122.73,
+              37.9
+            ],
+            [
+              -122.64,
+              38.18
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4c427331ed7db46d5f396008b3cdeb53a766d58.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.a4c427331ed7db46d5f396008b3cdeb53a766d58.001.1",
+        "areaDesc": "Marin, CA",
+        "geocode": {
+          "SAME": [
+            "006041"
+          ],
+          "UGC": [
+            "CAC041"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC041"
+        ],
+        "references": [],
+        "sent": "2026-12-29T19:00:00-08:00",
+        "effective": "2026-12-29T19:00:00-08:00",
+        "onset": "2026-12-29T19:00:00-08:00",
+        "expires": "2026-12-29T22:00:00-08:00",
+        "ends": "2026-12-29T22:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Alert",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Immediate",
+        "event": "Flash Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flash Flood Warning issued December 29 at 7:00PM PST until December 29 at 10:00PM PST by NWS San Francisco CA",
+        "description": "FFWMTR\n\nThe National Weather Service in San Francisco has issued a\n\n* Flash Flood Warning for...\nSoutheastern Marin County in northern California...\n\n* Until 1000 PM PST.\n\n* At 700 PM PST, Doppler radar indicated heavy rain along the Highway\n101 corridor. Flash flooding is already occurring.\n\nHAZARD...Life threatening flash flooding. Heavy rain producing\nflash flooding.\n\nSOURCE...Radar indicated.\n\nIMPACT...Life threatening flash flooding of creeks and streams,\nurban areas, highways, streets and underpasses.\n\n* Some locations that will experience flash flooding include...\nSan Rafael, Novato, Mill Valley, San Anselmo, Larkspur, Corte\nMadera, Tiburon, Fairfax, Sausalito, Lucas Valley-Marinwood,\nKentfield, San Geronimo, Stinson Beach, Black Point-Green Point,\nTamalpais-Homestead, Strawberry, Tamalpais-Homestead Valley, Muir\nBeach, Ross and Belvedere.",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FFWMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS56 KMTR 300300"
+          ],
+          "flashFloodDetection": [
+            "RADAR INDICATED"
+          ],
+          "flashFloodDamageThreat": [
+            "CONSIDERABLE"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.NEW.KMTR.FF.W.0004.261230T0300Z-261230T0600Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-29T22:00:00-08:00"
+          ],
+          "WEAHandling": [
+            "Imminent Threat"
+          ],
+          "CMAMtext": [
+            "NWS: FLASH FLOOD WARNING this area til 10:00 PM PST. Avoid flooded areas."
+          ],
+          "CMAMlongtext": [
+            "National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 10:00 PM PST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order."
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FFW"
+          ],
+          "NationalWeatherService": [
+            "FFW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1390f9549db144c488cc36e8504a181cfd6ba1ba.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.43,
+              37.96
+            ],
+            [
+              -122.26,
+              38.06
+            ],
+            [
+              -122.15,
+              38.02
+            ],
+            [
+              -121.71,
+              38
+            ],
+            [
+              -121.68,
+              38.01
+            ],
+            [
+              -121.73,
+              38.03
+            ],
+            [
+              -121.58,
+              38.09
+            ],
+            [
+              -121.56,
+              37.54
+            ],
+            [
+              -121.47,
+              37.48
+            ],
+            [
+              -121.96,
+              37.46
+            ],
+            [
+              -122.09,
+              37.5
+            ],
+            [
+              -122.16,
+              37.67
+            ],
+            [
+              -122.25,
+              37.75
+            ],
+            [
+              -122.21,
+              37.75
+            ],
+            [
+              -122.22,
+              37.76
+            ],
+            [
+              -122.21,
+              37.76
+            ],
+            [
+              -122.33,
+              37.8
+            ],
+            [
+              -122.3,
+              37.83
+            ],
+            [
+              -122.31,
+              37.89
+            ],
+            [
+              -122.43,
+              37.96
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1390f9549db144c488cc36e8504a181cfd6ba1ba.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.1390f9549db144c488cc36e8504a181cfd6ba1ba.001.1",
+        "areaDesc": "Alameda, CA; Contra Costa, CA; Santa Clara, CA",
+        "geocode": {
+          "SAME": [
+            "006001",
+            "006013",
+            "006085"
+          ],
+          "UGC": [
+            "CAC001",
+            "CAC013",
+            "CAC085"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC001",
+          "https://api.weather.gov/zones/county/CAC013",
+          "https://api.weather.gov/zones/county/CAC085"
+        ],
+        "references": [],
+        "sent": "2026-12-29T18:48:00-08:00",
+        "effective": "2026-12-29T18:48:00-08:00",
+        "onset": "2026-12-29T18:48:00-08:00",
+        "expires": "2026-12-29T21:45:00-08:00",
+        "ends": "2026-12-29T21:45:00-08:00",
+        "status": "Actual",
+        "messageType": "Alert",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Advisory issued December 29 at 6:48PM PST until December 29 at 9:45PM PST by NWS San Francisco CA",
+        "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Alameda County in northern California...\nContra Costa County in northern California...\nNorth Central Santa Clara County in northern California...\n\n* WHEN...Until 945 PM PST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas. Some\nlow-water crossings may become impassable. Ponding of water in\nurban or other areas is occurring or is imminent.\n\n* ADDITIONAL DETAILS...\n- At 648 PM PST, Doppler radar indicated heavy rain. This  will\ncause urban and small stream flooding. Overflowing poor drainage\nareas will cause minor flooding in the advisory area.\n- Some locations that will experience flooding include...\nOakland, Fremont, Hayward, Concord, Berkeley, Richmond, Antioch,\nSan Leandro, Livermore, Alameda, San Ramon, Pleasanton, Union\nCity, Walnut Creek, Pittsburg, Dublin and Newark.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KMTR 300248"
+          ],
+          "NWSheadline": [
+            "FLOOD ADVISORY IN EFFECT UNTIL 945 PM PST THIS EVENING"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.NEW.KMTR.FA.Y.0080.261230T0248Z-261230T0545Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-29T21:45:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "FAY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a50a117d1857e5542577009780dda7060a47ac40.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.3,
+              38.84
+            ],
+            [
+              -121.27,
+              38.91
+            ],
+            [
+              -121,
+              38.49
+            ],
+            [
+              -120.93,
+              38.04
+            ],
+            [
+              -121.56,
+              38.02
+            ],
+            [
+              -121.6,
+              38.11
+            ],
+            [
+              -121.75,
+              38.03
+            ],
+            [
+              -121.84,
+              38.06
+            ],
+            [
+              -121.66,
+              38.17
+            ],
+            [
+              -121.67,
+              38.18
+            ],
+            [
+              -121.89,
+              38.05
+            ],
+            [
+              -121.88,
+              38.06
+            ],
+            [
+              -121.89,
+              38.06
+            ],
+            [
+              -122,
+              38.14
+            ],
+            [
+              -122.13,
+              38.04
+            ],
+            [
+              -122.24,
+              38.07
+            ],
+            [
+              -122.29,
+              38.15
+            ],
+            [
+              -122.2,
+              38.16
+            ],
+            [
+              -122.21,
+              38.32
+            ],
+            [
+              -122.06,
+              38.33
+            ],
+            [
+              -122.3,
+              38.84
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a50a117d1857e5542577009780dda7060a47ac40.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.a50a117d1857e5542577009780dda7060a47ac40.001.1",
+        "areaDesc": "Amador, CA; Placer, CA; Sacramento, CA; San Joaquin, CA; Solano, CA; Sutter, CA; Yolo, CA",
+        "geocode": {
+          "SAME": [
+            "006005",
+            "006061",
+            "006067",
+            "006077",
+            "006095",
+            "006101",
+            "006113"
+          ],
+          "UGC": [
+            "CAC005",
+            "CAC061",
+            "CAC067",
+            "CAC077",
+            "CAC095",
+            "CAC101",
+            "CAC113"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC005",
+          "https://api.weather.gov/zones/county/CAC061",
+          "https://api.weather.gov/zones/county/CAC067",
+          "https://api.weather.gov/zones/county/CAC077",
+          "https://api.weather.gov/zones/county/CAC095",
+          "https://api.weather.gov/zones/county/CAC101",
+          "https://api.weather.gov/zones/county/CAC113"
+        ],
+        "references": [],
+        "sent": "2026-12-29T18:31:00-08:00",
+        "effective": "2026-12-29T18:31:00-08:00",
+        "onset": "2026-12-29T18:31:00-08:00",
+        "expires": "2026-12-30T00:30:00-08:00",
+        "ends": "2026-12-30T00:30:00-08:00",
+        "status": "Actual",
+        "messageType": "Alert",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS Sacramento CA",
+        "headline": "Flood Advisory issued December 29 at 6:31PM PST until December 30 at 12:30AM PST by NWS Sacramento CA",
+        "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Portions of Placer, Sacramento, northern San Joaquin,\nSolano, southeastern Sutter, Yolo and southwestern Amador counties.\n\n* WHEN...Until 1230 AM PST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nRises in small streams and normally dry arroyos. Water over\nroadways.\n\n* ADDITIONAL DETAILS...\n- At 626 PM PST, Doppler radar indicated heavy rain. This  will\ncause urban and small stream flooding. Between 0.5 and 1 inch\nof rain has fallen, with another band of rain moving through.\n- Some locations that will experience flooding include...\nSacramento, Stockton, Elk Grove, Roseville, Vallejo,\nFairfield, Vacaville, Citrus Heights, Folsom, Davis, Rocklin,\nWoodland, Benicia, Galt, Carmichael, Fair Oaks, Rancho\nCordova, Lodi, West Sacramento and Lincoln.\n- Includes portions of Interstate 5, Highway 50, Interstate 80\nand Highway 99.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSSTO"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KSTO 300231"
+          ],
+          "NWSheadline": [
+            "FLOOD ADVISORY IN EFFECT UNTIL 1230 AM PST WEDNESDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.NEW.KSTO.FA.Y.0028.261230T0231Z-261230T0830Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T00:30:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "FAY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f351d03bb12eab4c71da9a2f47d05b745d1d7f3c.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.51,
+              37.78
+            ],
+            [
+              -122.4,
+              37.81
+            ],
+            [
+              -122.39,
+              37.75
+            ],
+            [
+              -122.36,
+              37.73
+            ],
+            [
+              -122.39,
+              37.72
+            ],
+            [
+              -122.37,
+              37.66
+            ],
+            [
+              -122.4,
+              37.63
+            ],
+            [
+              -122.25,
+              37.54
+            ],
+            [
+              -122.27,
+              37.53
+            ],
+            [
+              -122.22,
+              37.55
+            ],
+            [
+              -122.25,
+              37.51
+            ],
+            [
+              -122.22,
+              37.5
+            ],
+            [
+              -122.23,
+              37.49
+            ],
+            [
+              -122.13,
+              37.51
+            ],
+            [
+              -122.08,
+              37.36
+            ],
+            [
+              -122.41,
+              37.3
+            ],
+            [
+              -122.45,
+              37.48
+            ],
+            [
+              -122.52,
+              37.52
+            ],
+            [
+              -122.51,
+              37.78
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f351d03bb12eab4c71da9a2f47d05b745d1d7f3c.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.f351d03bb12eab4c71da9a2f47d05b745d1d7f3c.001.1",
+        "areaDesc": "San Francisco, CA; San Mateo, CA; Santa Clara, CA",
+        "geocode": {
+          "SAME": [
+            "006075",
+            "006081",
+            "006085"
+          ],
+          "UGC": [
+            "CAC075",
+            "CAC081",
+            "CAC085"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC075",
+          "https://api.weather.gov/zones/county/CAC081",
+          "https://api.weather.gov/zones/county/CAC085"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e16bda02d8abcaad82911f8a59193068697a3d3.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.4e16bda02d8abcaad82911f8a59193068697a3d3.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T16:19:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T18:17:00-08:00",
+        "effective": "2026-12-29T18:17:00-08:00",
+        "onset": "2026-12-29T18:17:00-08:00",
+        "expires": "2026-12-29T20:45:00-08:00",
+        "ends": "2026-12-29T20:45:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Advisory issued December 29 at 6:17PM PST until December 29 at 8:45PM PST by NWS San Francisco CA",
+        "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall continues.\n\n* WHERE...San Francisco County in northern California...\nSan Mateo County in northern California...\nNorthwestern Santa Clara County in northern California...\n\n* WHEN...Until 845 PM PST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nWater over roadways.\n\n* ADDITIONAL DETAILS...\n- At 617 PM PST, Doppler radar indicated heavy rain. This is\ncausing urban and small stream flooding.\n- Additional rainfall amounts up to 2 inches are expected over the\narea. This additional rain will result in minor flooding.\n- Some locations that will experience flooding include...\nSan Francisco, Daly City, San Mateo, Redwood City, Mountain View,\nPalo Alto, South San Francisco, San Bruno, Pacifica, Menlo Park,\nFoster City, Los Altos, Burlingame, San Carlos, East Palo Alto,\nBelmont, Millbrae, Half Moon Bay, Hillsborough and Los Altos\nHills.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KMTR 300217"
+          ],
+          "NWSheadline": [
+            "FLOOD ADVISORY NOW IN EFFECT UNTIL 845 PM PST THIS EVENING"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.EXT.KMTR.FA.Y.0077.000000T0000Z-261230T0445Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-29T20:45:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.94f381af02b07ff8169058d78af466a278a1dfcc.001.1,2026-12-29T13:40:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "FAY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea814d50edfb09cb39d96e40ea9899656b341fe.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.84,
+              38.58
+            ],
+            [
+              -122.8,
+              38.56
+            ],
+            [
+              -122.73,
+              38.5
+            ],
+            [
+              -122.78,
+              38.45
+            ],
+            [
+              -122.71,
+              38.37
+            ],
+            [
+              -122.69,
+              38.32
+            ],
+            [
+              -122.7,
+              38.32
+            ],
+            [
+              -122.78,
+              38.36
+            ],
+            [
+              -122.81,
+              38.39
+            ],
+            [
+              -122.82,
+              38.41
+            ],
+            [
+              -122.85,
+              38.43
+            ],
+            [
+              -122.87,
+              38.43
+            ],
+            [
+              -122.92,
+              38.48
+            ],
+            [
+              -122.93,
+              38.51
+            ],
+            [
+              -122.9,
+              38.51
+            ],
+            [
+              -122.88,
+              38.52
+            ],
+            [
+              -122.87,
+              38.52
+            ],
+            [
+              -122.87,
+              38.58
+            ],
+            [
+              -122.84,
+              38.58
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea814d50edfb09cb39d96e40ea9899656b341fe.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.9ea814d50edfb09cb39d96e40ea9899656b341fe.001.1",
+        "areaDesc": "Sonoma, CA",
+        "geocode": {
+          "SAME": [
+            "006097"
+          ],
+          "UGC": [
+            "CAC097"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC097"
+        ],
+        "references": [],
+        "sent": "2026-12-29T17:52:00-08:00",
+        "effective": "2026-12-29T17:52:00-08:00",
+        "onset": "2026-12-29T17:52:00-08:00",
+        "expires": "2026-12-30T08:00:00-08:00",
+        "ends": "2026-12-30T08:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Alert",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Warning issued December 29 at 5:52PM PST until December 30 at 8:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Mark West Creek Watershed in Central Sonoma County in\nnorthern California...\n\n* WHEN...Until 800 AM PST Wednesday.\n\n* IMPACTS...Routes and infrastructure adjacent to creeks, small\nstreams, and tributaries in the Mark West Creek watershed will be\nimpacted by flood waters. Areas most prone to flooding include Mark\nWest Creek, Santa Rosa Creek, Laguna de Santa Rosa, and Windsor\nCreek. Numerous roads remain closed due to flooding.\n\n* ADDITIONAL DETAILS...\n- At 552 PM PST, Doppler radar indicated heavy rain. Flooding is\nongoing or expected to begin shortly in Mark West Creek\nWatershed. Between 1 and 2 inches of rain have fallen.\n- Some locations that will experience flooding include...\nSanta Rosa, Rohnert Park, Windsor, Cotati, Larkfield-Wikiup,\nSouth Santa Rosa Cdp, Forestville and Graton.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLWMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS46 KMTR 300152"
+          ],
+          "NWSheadline": [
+            "FLOOD WARNING FOR MARK WEST CREEK WATERSHED IN EFFECT UNTIL 8 AM PST WEDNESDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.NEW.KMTR.FA.W.0004.261230T0152Z-261230T1600Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T08:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FLW"
+          ],
+          "NationalWeatherService": [
+            "FAW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.2",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.2",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.2",
+        "areaDesc": "Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay",
+        "geocode": {
+          "SAME": [
+            "006041",
+            "006097",
+            "006081",
+            "006087"
+          ],
+          "UGC": [
+            "CAZ505",
+            "CAZ509",
+            "CAZ529"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ505",
+          "https://api.weather.gov/zones/forecast/CAZ509",
+          "https://api.weather.gov/zones/forecast/CAZ529"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.4",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.4",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-29T17:51:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2026-12-31T10:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "High Surf Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "High Surf Advisory issued December 29 at 5:51PM PST until December 31 at 10:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 1 AM WEDNESDAY TO 10 AM PST FRIDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.SU.Y.0010.000000T0000Z-261231T1800Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-31T10:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.002.2,2026-12-28T13:22:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "SUY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.1",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.1",
+        "areaDesc": "San Francisco; Southern Monterey Bay and Big Sur Coast",
+        "geocode": {
+          "SAME": [
+            "006075",
+            "006053"
+          ],
+          "UGC": [
+            "CAZ006",
+            "CAZ530"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ006",
+          "https://api.weather.gov/zones/forecast/CAZ530"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.3",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.3",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-30T01:00:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2026-12-30T09:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Coastal Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Coastal Flood Warning issued December 29 at 5:51PM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, up to 1.1 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Advisory,\nLarge breaking waves of 20 to 25 ft. For the Coastal Flood\nWarning, significant coastal flooding with up to 2.2 feet of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...San Francisco and Southern Monterey Bay and Big Sur\nCoast.\n\n* WHEN...For the Coastal Flood Advisory, until 1 AM PST\nWednesday. For the High Surf Advisory, until 10 AM PST\nThursday. For the Coastal Flood Warning, from 1 AM to 9 AM PST\nWednesday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, numerous road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY... ...HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD WARNING REMAINS IN EFFECT FROM 1 AM TO 9 AM PST WEDNESDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.CF.W.0004.261230T0900Z-261230T1700Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T09:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "CFW"
+          ],
+          "NationalWeatherService": [
+            "CFW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.002.1",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.002.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.002.1",
+        "areaDesc": "North Bay Interior Valleys; San Francisco Bay Shoreline",
+        "geocode": {
+          "SAME": [
+            "006041",
+            "006055",
+            "006097",
+            "006001",
+            "006013",
+            "006081",
+            "006085"
+          ],
+          "UGC": [
+            "CAZ506",
+            "CAZ508"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ506",
+          "https://api.weather.gov/zones/forecast/CAZ508"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.003.2",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.003.2",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-30T01:00:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2026-12-30T09:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Coastal Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Coastal Flood Warning issued December 29 at 5:51PM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, Up to 1.1 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Coastal Flood\nWarning, Significant coastal flooding with up to 2.2 feet of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways.\n\n* WHERE...North Bay Interior Valleys and San Francisco Bay\nShoreline.\n\n* WHEN...For the Coastal Flood Advisory, until 1 AM PST\nWednesday. For the Coastal Flood Warning, from 1 AM to 9 AM\nPST Wednesday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, numerous road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal areas.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY... ...COASTAL FLOOD WARNING REMAINS IN EFFECT FROM 1 AM TO 9 AM PST WEDNESDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.CF.W.0004.261230T0900Z-261230T1700Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T09:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "CFW"
+          ],
+          "NationalWeatherService": [
+            "CFW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.1",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.1",
+        "areaDesc": "Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay",
+        "geocode": {
+          "SAME": [
+            "006041",
+            "006097",
+            "006081",
+            "006087"
+          ],
+          "UGC": [
+            "CAZ505",
+            "CAZ509",
+            "CAZ529"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ505",
+          "https://api.weather.gov/zones/forecast/CAZ509",
+          "https://api.weather.gov/zones/forecast/CAZ529"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.3",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.3",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-31T10:00:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2027-01-01T10:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "High Surf Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "High Surf Warning issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 1 AM WEDNESDAY TO 10 AM PST FRIDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.SU.W.0003.261231T1800Z-270101T1800Z/"
+          ],
+          "eventEndingTime": [
+            "2027-01-01T10:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.002.1,2026-12-28T13:22:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "SUW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.3",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.3",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.003.3",
+        "areaDesc": "Coastal North Bay Including Point Reyes National Seashore; San Francisco Peninsula Coast; Northern Monterey Bay",
+        "geocode": {
+          "SAME": [
+            "006041",
+            "006097",
+            "006081",
+            "006087"
+          ],
+          "UGC": [
+            "CAZ505",
+            "CAZ509",
+            "CAZ529"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ505",
+          "https://api.weather.gov/zones/forecast/CAZ509",
+          "https://api.weather.gov/zones/forecast/CAZ529"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.2",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.002.2",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-30T01:00:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2027-01-01T10:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Coastal Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Coastal Flood Advisory issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the High Surf Advisory, Large breaking waves of 25 to\n30 ft. For the Coastal Flood Advisory, Up to 2.2 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...Coastal North Bay Including Point Reyes National\nSeashore, San Francisco Peninsula Coast and Northern Monterey\nBay.\n\n* WHEN...For the High Surf Advisory, until 10 AM PST Thursday.\nFor the Coastal Flood Advisory, from 1 AM Wednesday to 10 AM\nPST Friday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, isolated road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Monitor",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 1 AM WEDNESDAY TO 10 AM PST FRIDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.CF.Y.0024.261230T0900Z-270101T1800Z/"
+          ],
+          "eventEndingTime": [
+            "2027-01-01T10:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "CFY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.2",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.2",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.2",
+        "areaDesc": "San Francisco; Southern Monterey Bay and Big Sur Coast",
+        "geocode": {
+          "SAME": [
+            "006075",
+            "006053"
+          ],
+          "UGC": [
+            "CAZ006",
+            "CAZ530"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ006",
+          "https://api.weather.gov/zones/forecast/CAZ530"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.5",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.5",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-31T10:00:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2027-01-01T10:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Moderate",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "High Surf Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "High Surf Warning issued December 29 at 5:51PM PST until January 1 at 10:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, up to 1.1 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Advisory,\nLarge breaking waves of 20 to 25 ft. For the Coastal Flood\nWarning, significant coastal flooding with up to 2.2 feet of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...San Francisco and Southern Monterey Bay and Big Sur\nCoast.\n\n* WHEN...For the Coastal Flood Advisory, until 1 AM PST\nWednesday. For the High Surf Advisory, until 10 AM PST\nThursday. For the Coastal Flood Warning, from 1 AM to 9 AM PST\nWednesday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, numerous road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY... ...HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD WARNING REMAINS IN EFFECT FROM 1 AM TO 9 AM PST WEDNESDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.SU.W.0003.261231T1800Z-270101T1800Z/"
+          ],
+          "eventEndingTime": [
+            "2027-01-01T10:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.001.1,2026-12-28T13:22:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "SUW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.4",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.4",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.4",
+        "areaDesc": "San Francisco; Southern Monterey Bay and Big Sur Coast",
+        "geocode": {
+          "SAME": [
+            "006075",
+            "006053"
+          ],
+          "UGC": [
+            "CAZ006",
+            "CAZ530"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ006",
+          "https://api.weather.gov/zones/forecast/CAZ530"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.6",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.6",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-29T17:51:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2026-12-31T10:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "High Surf Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "High Surf Advisory issued December 29 at 5:51PM PST until December 31 at 10:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, up to 1.1 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Advisory,\nLarge breaking waves of 20 to 25 ft. For the Coastal Flood\nWarning, significant coastal flooding with up to 2.2 feet of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...San Francisco and Southern Monterey Bay and Big Sur\nCoast.\n\n* WHEN...For the Coastal Flood Advisory, until 1 AM PST\nWednesday. For the High Surf Advisory, until 10 AM PST\nThursday. For the Coastal Flood Warning, from 1 AM to 9 AM PST\nWednesday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, numerous road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY... ...HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD WARNING REMAINS IN EFFECT FROM 1 AM TO 9 AM PST WEDNESDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.SU.Y.0010.000000T0000Z-261231T1800Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-31T10:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.001.2,2026-12-28T13:22:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "SUY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.3",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.3",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.3",
+        "areaDesc": "San Francisco; Southern Monterey Bay and Big Sur Coast",
+        "geocode": {
+          "SAME": [
+            "006075",
+            "006053"
+          ],
+          "UGC": [
+            "CAZ006",
+            "CAZ530"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ006",
+          "https://api.weather.gov/zones/forecast/CAZ530"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.4",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.001.4",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-29T17:51:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2026-12-30T01:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Coastal Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Coastal Flood Advisory issued December 29 at 5:51PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, up to 1.1 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Advisory,\nLarge breaking waves of 20 to 25 ft. For the Coastal Flood\nWarning, significant coastal flooding with up to 2.2 feet of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the High Surf Warning,\nDangerously large breaking waves of 25 to 30 ft.\n\n* WHERE...San Francisco and Southern Monterey Bay and Big Sur\nCoast.\n\n* WHEN...For the Coastal Flood Advisory, until 1 AM PST\nWednesday. For the High Surf Advisory, until 10 AM PST\nThursday. For the Coastal Flood Warning, from 1 AM to 9 AM PST\nWednesday. For the High Surf Warning, from 10 AM Thursday to\n10 AM PST Friday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, numerous road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal\nareas. Dangerously large breaking waves can overpower\nswimmers, pulling people into the sea from beaches, jetties,\nand rocks resulting in significant physical injury and\nincreasing the risk of drowning.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.\n\nEveryone should remain out of the water due to life-threatening\nsurf conditions. Stay off of jetties, piers, and other waterside\ninfrastructure.",
+        "response": "Monitor",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY... ...HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 10 AM PST THURSDAY... ...COASTAL FLOOD WARNING REMAINS IN EFFECT FROM 1 AM TO 9 AM PST WEDNESDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 10 AM THURSDAY TO 10 AM PST FRIDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.CF.Y.0023.000000T0000Z-261230T0900Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T01:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.001.4,2026-12-28T13:22:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d533b65241dfff4146fda46fb43142edabf304a2.001.1,2026-12-27T20:21:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e0552e6b51c3486d1fff252e1c5c1775261e8bc4.002.2,2026-12-27T16:07:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e0552e6b51c3486d1fff252e1c5c1775261e8bc4.001.2,2026-12-27T16:07:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.acd5c3c47b168a31112b49244e43d0b867056aa5.001.2,2026-12-26T23:28:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.850c8d30c37e6d280f06137aef7966340218e08e.001.3,2026-12-26T15:11:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "CFY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.002.2",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.002.2",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.002.2",
+        "areaDesc": "North Bay Interior Valleys; San Francisco Bay Shoreline",
+        "geocode": {
+          "SAME": [
+            "006041",
+            "006055",
+            "006097",
+            "006001",
+            "006013",
+            "006081",
+            "006085"
+          ],
+          "UGC": [
+            "CAZ506",
+            "CAZ508"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ506",
+          "https://api.weather.gov/zones/forecast/CAZ508"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.003.3",
+            "identifier": "urn:oid:2.49.0.1.840.0.c00c316dc779a7704ba82e5286a017e48fea4fb4.003.3",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T04:12:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T17:51:00-08:00",
+        "effective": "2026-12-29T17:51:00-08:00",
+        "onset": "2026-12-29T17:51:00-08:00",
+        "expires": "2026-12-30T02:00:00-08:00",
+        "ends": "2026-12-30T01:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Coastal Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Coastal Flood Advisory issued December 29 at 5:51PM PST until December 30 at 1:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...For the Coastal Flood Advisory, Up to 1.1 ft of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways. For the Coastal Flood\nWarning, Significant coastal flooding with up to 2.2 feet of\ninundation above ground level is possible in low-lying areas\nnear shorelines and tidal waterways.\n\n* WHERE...North Bay Interior Valleys and San Francisco Bay\nShoreline.\n\n* WHEN...For the Coastal Flood Advisory, until 1 AM PST\nWednesday. For the Coastal Flood Warning, from 1 AM to 9 AM\nPST Wednesday.\n\n* IMPACTS...High tides will result in flooding of low-lying\ninfrastructure, numerous road closures, and coastal erosion.\nRising tides will bring water and waves farther up the beach\nthan normal, restricting escape from beaches and coastal areas.\n\n* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide\nis expected to be 2.2 ft above normal (8.0 ft MLLW) at 4:49 AM\nWednesday. These predictions include up to 2.3 ft of surge that\nwill enhance the astronomical tide and flooding threat. High\ntide varies up to 90 minutes earlier or later along the Pacific\nCoast and through the San Francisco Bay, respectively.",
+        "instruction": "Take the necessary actions to protect flood-prone property. If\ntravel is required, do not drive around barricades or through\nwater of unknown depth.",
+        "response": "Monitor",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "CFWMTR"
+          ],
+          "WMOidentifier": [
+            "WHUS46 KMTR 300151"
+          ],
+          "NWSheadline": [
+            "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST WEDNESDAY... ...COASTAL FLOOD WARNING REMAINS IN EFFECT FROM 1 AM TO 9 AM PST WEDNESDAY"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.CF.Y.0023.000000T0000Z-261230T0900Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T01:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.1adabf1c299019b56c7c7af25672125ac8187107.003.1,2026-12-28T13:22:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d533b65241dfff4146fda46fb43142edabf304a2.002.1,2026-12-27T20:21:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e0552e6b51c3486d1fff252e1c5c1775261e8bc4.004.1,2026-12-27T16:07:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.acd5c3c47b168a31112b49244e43d0b867056aa5.002.1,2026-12-26T23:28:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.850c8d30c37e6d280f06137aef7966340218e08e.002.2,2026-12-26T15:11:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "CFY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00447392d799b09b1c0a982a68aa8497e943a8c9.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.42,
+              37.24
+            ],
+            [
+              -122.4,
+              37.25
+            ],
+            [
+              -122.4,
+              37.31
+            ],
+            [
+              -122.08,
+              37.37
+            ],
+            [
+              -122.02,
+              37.28
+            ],
+            [
+              -121.84,
+              37.19
+            ],
+            [
+              -121.68,
+              37
+            ],
+            [
+              -121.87,
+              36.94
+            ],
+            [
+              -121.93,
+              36.98
+            ],
+            [
+              -122.05,
+              36.95
+            ],
+            [
+              -122.13,
+              36.97
+            ],
+            [
+              -122.22,
+              37.03
+            ],
+            [
+              -122.28,
+              37.1
+            ],
+            [
+              -122.28,
+              37.09
+            ],
+            [
+              -122.34,
+              37.12
+            ],
+            [
+              -122.34,
+              37.11
+            ],
+            [
+              -122.42,
+              37.24
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00447392d799b09b1c0a982a68aa8497e943a8c9.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.00447392d799b09b1c0a982a68aa8497e943a8c9.001.1",
+        "areaDesc": "San Mateo, CA; Santa Clara, CA; Santa Cruz, CA",
+        "geocode": {
+          "SAME": [
+            "006081",
+            "006085",
+            "006087"
+          ],
+          "UGC": [
+            "CAC081",
+            "CAC085",
+            "CAC087"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC081",
+          "https://api.weather.gov/zones/county/CAC085",
+          "https://api.weather.gov/zones/county/CAC087"
+        ],
+        "references": [],
+        "sent": "2026-12-29T16:54:00-08:00",
+        "effective": "2026-12-29T16:54:00-08:00",
+        "onset": "2026-12-29T16:54:00-08:00",
+        "expires": "2026-12-29T20:00:00-08:00",
+        "ends": "2026-12-29T20:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Alert",
+        "category": "Met",
+        "severity": "Minor",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Advisory",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Advisory issued December 29 at 4:54PM PST until December 29 at 8:00PM PST by NWS San Francisco CA",
+        "description": "* WHAT...Urban area and small stream flooding caused by excessive\nrainfall is expected.\n\n* WHERE...Southeastern San Mateo County in northern California...\nSouthwestern Santa Clara County in northern California...\nSanta Cruz County in northern California...\n\n* WHEN...Until 800 PM PST.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nWater over roadways.\n\n* ADDITIONAL DETAILS...\n- At 454 PM PST, Doppler radar indicated heavy rain. This  will\ncause urban and small stream flooding.\n- Additional rainfall amounts up to 2 inches are expected over the\narea. This additional rain will result in minor flooding.\n- Some locations that will experience flooding include...\nPalo Alto, Santa Cruz, Cupertino, Saratoga, Los Gatos, Los Altos,\nCorralitos, Scotts Valley, Capitola, Live Oak, Los Altos Hills,\nBoulder Creek, Ben Lomond, Felton, Twin Lakes and Soquel.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KMTR 300054"
+          ],
+          "NWSheadline": [
+            "FLOOD ADVISORY IN EFFECT UNTIL 8 PM PST THIS EVENING"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "VTEC": [
+            "/O.NEW.KMTR.FA.Y.0079.261230T0054Z-261230T0400Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-29T20:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "NWS"
+          ],
+          "NationalWeatherService": [
+            "FAY"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c5c7a25da019385bb54763004a3359c24eb60dc.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -121.83,
+              37.26
+            ],
+            [
+              -121.88,
+              37.25
+            ],
+            [
+              -122.04,
+              37.46
+            ],
+            [
+              -121.99,
+              37.47
+            ],
+            [
+              -121.83,
+              37.26
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c5c7a25da019385bb54763004a3359c24eb60dc.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.6c5c7a25da019385bb54763004a3359c24eb60dc.001.1",
+        "areaDesc": "Santa Clara, CA",
+        "geocode": {
+          "SAME": [
+            "006085"
+          ],
+          "UGC": [
+            "CAC085"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC085"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6b6c0ab38a8d1f15319eed37b8a8a63711c476b.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.a6b6c0ab38a8d1f15319eed37b8a8a63711c476b.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-29T15:59:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T16:03:00-08:00",
+        "effective": "2026-12-29T16:03:00-08:00",
+        "onset": "2026-12-29T23:24:00-08:00",
+        "expires": "2026-12-30T04:15:00-08:00",
+        "ends": "2026-12-30T06:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Observed",
+        "urgency": "Immediate",
+        "event": "Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Warning issued December 29 at 4:03PM PST until December 30 at 6:00AM PST by NWS San Francisco CA",
+        "description": "...The Flood Warning continues for the following rivers in\nCalifornia...\n\nGuadalupe River above Guadalupe River abv Almaden Expwy affecting\nSanta Clara County.\n\nFor the Guadalupe River...including Guadalupe River abv Almaden\nExpwy...Moderate flooding is forecast.\n\n* WHAT...Moderate flooding is forecast. This approaches the flood of\nrecord.\n\n* WHERE...Guadalupe River above Guadalupe River abv Almaden Expwy.\n\n* WHEN...From this evening to Wednesday morning.\n\n* IMPACTS...At 11.0 feet, Moderate Flood Stage. River continues to\novertop upstream of Alma Avenue Bridge into the Elks Lodge,\nspilling north along Lelong Street. Alma Avenue/CA87 viaduct is\nflooded. Creek overbanks west near Minnesota Avenue downstream of\nAlma Avenue. Properties south of the old UPRR alignment in the\nNorthern Cross Neighborhood also at risk.\n\n* ADDITIONAL DETAILS...\n- At 3:45 PM PST Tuesday the stage was 3.0 feet.\n- Forecast...The river will rise above flood stage late this\nevening to 11.0 feet just after midnight tonight. Thereafter, the\nriver will fall below flood stage to 5.8 feet. The river is\nexpected to remain below flood stage, but will elevate again\nafter sunrise with a secondary crest around 7.0 feet late\nWednesday morning.\n- Flood stage is 10.5 feet.\n- Flood History...This crest compares to a previous crest of 10.5\nfeet on 02/03/1998.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov/mtr.\n\nThe next statement will be issued late tonight at 415 AM PST.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS86 KMTR 300003"
+          ],
+          "NWSheadline": [
+            "FLOOD WARNING REMAINS IN EFFECT FROM THIS EVENING TO WEDNESDAY MORNING"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.FL.W.0003.261230T0724Z-261230T1400Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T06:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FLS"
+          ],
+          "NationalWeatherService": [
+            "FLW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8395abe60de76c394b1e19dbb391ed33db2569d0.001.1",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8395abe60de76c394b1e19dbb391ed33db2569d0.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.8395abe60de76c394b1e19dbb391ed33db2569d0.001.1",
+        "areaDesc": "San Francisco; Marin Coastal Range; Sonoma Coastal Range; North Bay Interior Mountains; Coastal North Bay Including Point Reyes National Seashore; North Bay Interior Valleys; San Francisco Bay Shoreline; San Francisco Peninsula Coast; East Bay Interior Valleys; Santa Cruz Mountains; Santa Clara Valley Including San Jose; Eastern Santa Clara Hills; East Bay Hills; Southern Salinas Valley/Arroyo Seco and Lake San Antonio; Santa Lucia Mountains and Los Padres National Forest; Mountains Of San Benito County And Interior Monterey County Including Pinnacles National Park; Northern Salinas Valley/Hollister Valley and Carmel Valley; Northern Monterey Bay; Southern Monterey Bay and Big Sur Coast",
+        "geocode": {
+          "SAME": [
+            "006075",
+            "006041",
+            "006097",
+            "006055",
+            "006001",
+            "006013",
+            "006081",
+            "006085",
+            "006087",
+            "006053",
+            "006069"
+          ],
+          "UGC": [
+            "CAZ006",
+            "CAZ502",
+            "CAZ503",
+            "CAZ504",
+            "CAZ505",
+            "CAZ506",
+            "CAZ508",
+            "CAZ509",
+            "CAZ510",
+            "CAZ512",
+            "CAZ513",
+            "CAZ514",
+            "CAZ515",
+            "CAZ516",
+            "CAZ517",
+            "CAZ518",
+            "CAZ528",
+            "CAZ529",
+            "CAZ530"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ006",
+          "https://api.weather.gov/zones/forecast/CAZ502",
+          "https://api.weather.gov/zones/forecast/CAZ503",
+          "https://api.weather.gov/zones/forecast/CAZ504",
+          "https://api.weather.gov/zones/forecast/CAZ505",
+          "https://api.weather.gov/zones/forecast/CAZ506",
+          "https://api.weather.gov/zones/forecast/CAZ508",
+          "https://api.weather.gov/zones/forecast/CAZ509",
+          "https://api.weather.gov/zones/forecast/CAZ510",
+          "https://api.weather.gov/zones/forecast/CAZ512",
+          "https://api.weather.gov/zones/forecast/CAZ513",
+          "https://api.weather.gov/zones/forecast/CAZ514",
+          "https://api.weather.gov/zones/forecast/CAZ515",
+          "https://api.weather.gov/zones/forecast/CAZ516",
+          "https://api.weather.gov/zones/forecast/CAZ517",
+          "https://api.weather.gov/zones/forecast/CAZ518",
+          "https://api.weather.gov/zones/forecast/CAZ528",
+          "https://api.weather.gov/zones/forecast/CAZ529",
+          "https://api.weather.gov/zones/forecast/CAZ530"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.63c75ec0bcfc91e42bb086137b22c213d6163d57.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-28T14:48:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T14:43:00-08:00",
+        "effective": "2026-12-29T14:43:00-08:00",
+        "onset": "2026-12-29T14:43:00-08:00",
+        "expires": "2026-12-30T15:00:00-08:00",
+        "ends": "2027-01-02T04:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "event": "Flood Watch",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Watch issued December 29 at 2:43PM PST until January 2 at 4:00AM PST by NWS San Francisco CA",
+        "description": "* WHAT...Flooding caused by excessive rainfall remains possible.\n\n* WHERE...The Bay Area and Central Coast.\n\n* WHEN...Through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- Multiple rounds of moderate to heavy rainfall are expected now\nthrough late Friday night. Rain totals of 5 to 8 inches are\npossible for many locations over that time frame, with locally\nhigher amounts up to 10 inches or more for heaviest impacted\ncoastal ranges. Rises in creeks and mainstream rivers are\nexpected to lead to additional flooding concerns. Increasingly\nsaturated soils may lead to flash flooding, landslides and debris\nflows, especially for the Pickett, Timber and Plaskett Fire burn\nscars.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+        "response": "Prepare",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FFAMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS66 KMTR 292243"
+          ],
+          "NWSheadline": [
+            "FLOOD WATCH REMAINS IN EFFECT THROUGH LATE FRIDAY NIGHT"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.CON.KMTR.FA.A.0001.000000T0000Z-270102T1200Z/"
+          ],
+          "eventEndingTime": [
+            "2027-01-02T04:00:00-08:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e600b9e9e86904b702aa5224f47960cde5db9139.002.1,2026-12-27T10:41:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e600b9e9e86904b702aa5224f47960cde5db9139.001.1,2026-12-27T10:41:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7e9de73c716c4121e1137de89ce82a2ee308802f.001.1,2026-12-27T10:26:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FFA"
+          ],
+          "NationalWeatherService": [
+            "FAA"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f22a1df1e9f516460b87c07d4611a24d08733dd.001.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.64,
+              38.59
+            ],
+            [
+              -122.62,
+              38.65
+            ],
+            [
+              -122.39,
+              38.49
+            ],
+            [
+              -122.45,
+              38.44
+            ],
+            [
+              -122.53,
+              38.52
+            ],
+            [
+              -122.64,
+              38.59
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f22a1df1e9f516460b87c07d4611a24d08733dd.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.7f22a1df1e9f516460b87c07d4611a24d08733dd.001.1",
+        "areaDesc": "Napa, CA",
+        "geocode": {
+          "SAME": [
+            "006055"
+          ],
+          "UGC": [
+            "CAC055"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/CAC055"
+        ],
+        "references": [],
+        "sent": "2026-12-29T14:41:00-08:00",
+        "effective": "2026-12-29T14:41:00-08:00",
+        "onset": "2026-12-29T20:49:00-08:00",
+        "expires": "2026-12-30T02:45:00-08:00",
+        "ends": "2026-12-30T09:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Alert",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Likely",
+        "urgency": "Expected",
+        "event": "Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS San Francisco CA",
+        "headline": "Flood Warning issued December 29 at 2:41PM PST until December 30 at 9:00AM PST by NWS San Francisco CA",
+        "description": "...The National Weather Service in San Francisco has issued a Flood\nWarning for the following rivers in California...\n\nNapa River near St Helena affecting Napa County.\n\nFor the Napa River...including St Helena...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Napa River near St Helena.\n\n* WHEN...From this evening to Wednesday morning.\n\n* ADDITIONAL DETAILS...\n- At 2:30 PM PST Tuesday the stage was 4.5 feet.\n- Forecast...The river is expected to rise above flood stage this\nevening and crest to near 18.3 feet late this evening. The river\nis expected to fall below flood stage on Wednesday morning.\n- Flood stage is 18.0 feet.\n- Flood History...This crest compares to a previous crest of 17.7\nfeet on 01/01/1997.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nAdditional information is available at www.weather.gov/mtr.\n\nThe next statement will be issued late tonight at 245 AM PST.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLWMTR"
+          ],
+          "WMOidentifier": [
+            "WGUS46 KMTR 292241"
+          ],
+          "NWSheadline": [
+            "FLOOD WARNING IN EFFECT FROM THIS EVENING TO WEDNESDAY MORNING"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.NEW.KMTR.FL.W.0002.261230T0449Z-261230T1700Z/"
+          ],
+          "eventEndingTime": [
+            "2026-12-30T09:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FLW"
+          ],
+          "NationalWeatherService": [
+            "FLW"
+          ]
+        }
+      }
+    },
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8f23f2c2e2425b32114dc83f85e5fb3bbeb4ed1.001.1",
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8f23f2c2e2425b32114dc83f85e5fb3bbeb4ed1.001.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.b8f23f2c2e2425b32114dc83f85e5fb3bbeb4ed1.001.1",
+        "areaDesc": "Western Shasta County Foothills Between 1000-3000 ft; Shasta Lake Area and Interstate 5 Between 1000-3000 ft; South-Central Shasta County Including Redding Metro; Eastern Shasta County Foothills Between 1000-3000 ft; Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft; Northern Motherlode Between 1000-3000 ft; Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80; Central Motherlode Between 1000-3000 ft; Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50; Southern Motherlode Between 1000-3000 ft; Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft; Western Tehama County Foothills Between 1000-3000 ft; Northern Sacramento Valley in Tehama County; Central Glenn County Including Interstate 5; Eastern Glenn County; Butte County Below 1000 ft; Western Glenn and Colusa County Foothills Between 1000-3000 ft; Central Colusa County Including Interstate 5; Eastern Colusa County; Sutter and Yuba Counties Below 1000 ft; Capay Hills of Yolo County and Vaca Hills of Solano County; Western Yolo County Including Capay Valley and Interstate 505; Central Yolo and Northeast Solano Counties Including Woodland and Davis; Sacramento Metro and Western El Dorado and Amador Counties; Central Solano County Including Fairfield and Vacaville; Southwestern Solano County Including Vallejo; Sacramento County Delta; San Joaquin County Delta; Central San Joaquin County Including Stockton Metro; Tracy Triangle Below 1000 ft; Northeastern San Joaquin Valley Below 1000 ft; Eastern Diablo Range Above 1000 ft; Western Stanislaus County Below 1000 ft Including Interstate 5; Central Stanislaus County Including Modesto Metro",
+        "geocode": {
+          "SAME": [
+            "006089",
+            "006103",
+            "006063",
+            "006007",
+            "006115",
+            "006057",
+            "006061",
+            "006091",
+            "006017",
+            "006005",
+            "006009",
+            "006109",
+            "006021",
+            "006011",
+            "006101",
+            "006113",
+            "006095",
+            "006067",
+            "006077",
+            "006099"
+          ],
+          "UGC": [
+            "CAZ122",
+            "CAZ123",
+            "CAZ124",
+            "CAZ125",
+            "CAZ129",
+            "CAZ131",
+            "CAZ132",
+            "CAZ134",
+            "CAZ135",
+            "CAZ137",
+            "CAZ138",
+            "CAZ141",
+            "CAZ142",
+            "CAZ144",
+            "CAZ145",
+            "CAZ146",
+            "CAZ147",
+            "CAZ148",
+            "CAZ149",
+            "CAZ150",
+            "CAZ151",
+            "CAZ152",
+            "CAZ153",
+            "CAZ154",
+            "CAZ155",
+            "CAZ156",
+            "CAZ157",
+            "CAZ158",
+            "CAZ159",
+            "CAZ160",
+            "CAZ161",
+            "CAZ162",
+            "CAZ163",
+            "CAZ164"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/forecast/CAZ122",
+          "https://api.weather.gov/zones/forecast/CAZ123",
+          "https://api.weather.gov/zones/forecast/CAZ124",
+          "https://api.weather.gov/zones/forecast/CAZ125",
+          "https://api.weather.gov/zones/forecast/CAZ129",
+          "https://api.weather.gov/zones/forecast/CAZ131",
+          "https://api.weather.gov/zones/forecast/CAZ132",
+          "https://api.weather.gov/zones/forecast/CAZ134",
+          "https://api.weather.gov/zones/forecast/CAZ135",
+          "https://api.weather.gov/zones/forecast/CAZ137",
+          "https://api.weather.gov/zones/forecast/CAZ138",
+          "https://api.weather.gov/zones/forecast/CAZ141",
+          "https://api.weather.gov/zones/forecast/CAZ142",
+          "https://api.weather.gov/zones/forecast/CAZ144",
+          "https://api.weather.gov/zones/forecast/CAZ145",
+          "https://api.weather.gov/zones/forecast/CAZ146",
+          "https://api.weather.gov/zones/forecast/CAZ147",
+          "https://api.weather.gov/zones/forecast/CAZ148",
+          "https://api.weather.gov/zones/forecast/CAZ149",
+          "https://api.weather.gov/zones/forecast/CAZ150",
+          "https://api.weather.gov/zones/forecast/CAZ151",
+          "https://api.weather.gov/zones/forecast/CAZ152",
+          "https://api.weather.gov/zones/forecast/CAZ153",
+          "https://api.weather.gov/zones/forecast/CAZ154",
+          "https://api.weather.gov/zones/forecast/CAZ155",
+          "https://api.weather.gov/zones/forecast/CAZ156",
+          "https://api.weather.gov/zones/forecast/CAZ157",
+          "https://api.weather.gov/zones/forecast/CAZ158",
+          "https://api.weather.gov/zones/forecast/CAZ159",
+          "https://api.weather.gov/zones/forecast/CAZ160",
+          "https://api.weather.gov/zones/forecast/CAZ161",
+          "https://api.weather.gov/zones/forecast/CAZ162",
+          "https://api.weather.gov/zones/forecast/CAZ163",
+          "https://api.weather.gov/zones/forecast/CAZ164"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.064eaa800e2e19e1a284784499efe5dc4f21a408.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.064eaa800e2e19e1a284784499efe5dc4f21a408.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-27T09:02:00-08:00"
+          },
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bde10f5f6378275bfe27ddc5193ed72217dc305d.001.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.bde10f5f6378275bfe27ddc5193ed72217dc305d.001.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-12-28T10:26:00-08:00"
+          }
+        ],
+        "sent": "2026-12-29T10:54:00-08:00",
+        "effective": "2026-12-29T10:54:00-08:00",
+        "onset": "2026-12-29T16:00:00-08:00",
+        "expires": "2026-12-30T16:00:00-08:00",
+        "ends": "2027-01-02T04:00:00-08:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Possible",
+        "urgency": "Future",
+        "event": "Flood Watch",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS Sacramento CA",
+        "headline": "Flood Watch issued December 29 at 10:54AM PST until January 2 at 4:00AM PST by NWS Sacramento CA",
+        "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of the Delta, central Valley and foothills\n\n* WHEN...From 4 PM PST this afternoon through late Friday night.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nCreeks and streams may rise out of their banks. Flooding may occur\nin poor drainage and urban areas. Low-water crossings may be\nflooded. Storm drains and ditches may become clogged with debris.\nMinor risk for debris flow concerns for the Gann Fire burn scar.\n\n* ADDITIONAL DETAILS...\n- A prolonged period of moderate to heavy rainfall is expected from\nTuesday afternoon through Friday night.\n- http://www.weather.gov/safety/flood",
+        "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+        "response": "Prepare",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FFASTO"
+          ],
+          "WMOidentifier": [
+            "WGUS66 KSTO 291854"
+          ],
+          "NWSheadline": [
+            "FLOOD WATCH REMAINS IN EFFECT FROM 4 PM PST THIS AFTERNOON THROUGH LATE FRIDAY NIGHT"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.CON.KSTO.FA.A.0002.261230T0000Z-270102T1200Z/"
+          ],
+          "eventEndingTime": [
+            "2027-01-02T04:00:00-08:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FFA"
+          ],
+          "NationalWeatherService": [
+            "FAA"
+          ]
+        }
+      }
+    }
+  ],
+  "title": "Current watches, warnings, and advisories for California",
+  "updated": "2026-12-30T03:26:12+00:00"
+}
